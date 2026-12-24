@@ -1,1 +1,1 @@
-[{"relation":["delegate_permission/common.handle_all_urls"],"target":{"namespace":"android_app","package_name":"app.firstsecondary.platform","sha256_cert_fingerprints":["02:51:16:50:38:69:11:17:E5:7E:A3:A1:ED:7F:3B:B7:89:21:73:FE:02:77:57:DA:E6:CC:DF:06:28:E7:21:17"]}}]
+[{"relation":["delegate_permission/common.handle_all_urls"],"target":{"namespace":"android_app","package_name":"app.firstsecondary.platform","sha256_cert_fingerprints":["99:3B:DF:19:8E:3F:F2:EF:77:E8:BB:DF:8D:6B:19:E0:CC:BA:9C:BB:DF:08:4A:1C:B2:03:F3:9A:81:B0:22:84"]}}]
